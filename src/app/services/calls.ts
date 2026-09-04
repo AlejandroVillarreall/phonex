@@ -17,7 +17,7 @@ export interface Call {
   providedIn: 'root'
 })
 export class CallsService {
-  private baseUrl = 'http://localhost:3000';
+    private baseUrl = 'https://phonex-backend-production.up.railway.app';
 
   constructor(private http: HttpClient) {}
 
