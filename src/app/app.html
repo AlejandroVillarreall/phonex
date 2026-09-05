@@ -68,10 +68,10 @@
           </tr>
         </thead>
         <tbody>
-          <tr *ngFor="let call of calls()" [ngClass]="'row-' + call.status">
+           <tr *ngFor="let call of calls()" [ngClass]="'row-' + displayLabel(call.status)">
             <td>{{ call.id }}</td>
             <td class="phone">{{ call.phoneNumber }}</td>
-            <td><span class="status-tag" [ngClass]="call.status">{{ call.status === 'CONTESTO' || call.status === 'OCUPADO' ? 'SI' : (call.status === 'NO_DISPONIBLE' ? 'NO' : call.status) }}</span></td>
+            <td><span class="status-tag" [ngClass]="displayLabel(call.status)">{{ displayLabel(call.status) }}</span></td>
             <td>{{ call.attempt }}</td>
           </tr>
         </tbody>

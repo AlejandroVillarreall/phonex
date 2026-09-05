@@ -139,4 +139,9 @@ export class App {
   countByStatus(status: string): number {
     return this.calls().filter(c => c.status === status).length;
   }
+    displayLabel(status: string): string {
+    if (status === 'CONTESTO' || status === 'OCUPADO') return 'SI';
+    if (status === 'NO_DISPONIBLE') return 'NO';
+    return status;
+  }
 }
